@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/admin-dashboard-with-React.js/static/css/main.54284fb2.css",
+    "main.js": "/admin-dashboard-with-React.js/static/js/main.ec30c19d.js",
+    "static/js/453.14092e0e.chunk.js": "/admin-dashboard-with-React.js/static/js/453.14092e0e.chunk.js",
+    "index.html": "/admin-dashboard-with-React.js/index.html",
+    "main.54284fb2.css.map": "/admin-dashboard-with-React.js/static/css/main.54284fb2.css.map",
+    "main.ec30c19d.js.map": "/admin-dashboard-with-React.js/static/js/main.ec30c19d.js.map",
+    "453.14092e0e.chunk.js.map": "/admin-dashboard-with-React.js/static/js/453.14092e0e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.54284fb2.css",
+    "static/js/main.ec30c19d.js"
+  ]
+}
